@@ -1,0 +1,6 @@
+{
+  "name": "AI Podcast Generator",
+  "description": "Generate a 30-minute, immersive two-person podcast script on any topic using the power of AI. Provide a topic and get a complete script with a host and a guest, ready for recording.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
